@@ -1,0 +1,17 @@
+# Local MRI datasets
+/axial_t1wce_2_class/
+/coronal_t1wce_2_class/
+/sagittal_t1wce_2_class/
+/data/
+
+# Generated model artifacts
+/brain_tumor_retinanet_outputs/
+*.weights.h5
+*.keras
+*.h5
+
+# Python and notebook state
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
